@@ -1,0 +1,21 @@
+{
+  "id": "paseo-material-icons",
+  "name": "Material Icon Theme for Paseo",
+  "description": "Material Icon Theme icons for Paseo’s built-in Files and Git Changes trees. Unofficial plugin.",
+  "requirements": {
+    "paseo": ">=0.22.3"
+  },
+  "translations": {
+    "ko": {
+      "name": "Material Icon Theme for Paseo",
+      "description": "Paseo의 기본 파일 탐색기와 Git 변경사항 트리에 Material Icon Theme 아이콘을 적용하는 비공식 플러그인입니다.",
+      "media": [
+        "assets/trees-ko.png"
+      ]
+    }
+  },
+  "media": [
+    "assets/trees-en.png"
+  ],
+  "icon": "assets/icon.png"
+}
