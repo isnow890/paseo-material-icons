@@ -3,6 +3,9 @@
 <p align="center">Recognize files and folders at a glance in <strong>Files</strong> and <strong>Git Changes</strong>.</p>
 <p align="center"><a href="README.ko.md">한국어</a> · <a href="#install">Install</a> · <a href="#settings">Settings</a> · <a href="#how-it-works">How it works</a></p>
 
+> [!NOTE]
+> **Desktop and web only.** The theme doesn't apply in Paseo’s iOS or Android apps. [Join the discussion about mobile support](https://github.com/getpaseo/paseo/discussions/15480).
+
 ![Files and Git Changes side by side. The .gitignore file stays bright, while node_modules and .env are dimmed.](assets/trees-en.png)
 
 <sub>Preview rendered with the plugin on sample trees. The two panels are shown side by side for comparison.</sub>
@@ -11,7 +14,7 @@ I’ve used [Material Icon Theme](https://github.com/material-extensions/vscode-
 
 ## Install
 
-Requires **Paseo 0.22.3 or later** on the daemon and client. Works on desktop and web. Enable plugins in **Settings → Plugins** on the host that owns your workspace. Paseo plugins run as trusted code. Review the [client](client/) and [Git helper](server/ignored.ts) before installing.
+Requires **Paseo 0.22.3 or later** on the daemon and client. Enable plugins in **Settings → Plugins** on the host that owns your workspace. Paseo plugins run as trusted code. Review the [client](client/) and [Git helper](server/ignored.ts) before installing.
 
 ```sh
 paseo plugin add git:isnow890/paseo-material-icons
@@ -49,7 +52,7 @@ The client matches visible names against bundled SVGs. For Git dimming it reads 
 
 No source file contents are sent. Git reads its index, configuration and ignore rules. The plugin does not stage changes, write to your repository, download artwork or send telemetry.
 
-**Limits** · Native mobile apps keep their own icons. This integration depends on Paseo’s desktop/web tree markup and React row metadata, tested against 0.22.3. A Paseo update can require an adjustment. If Git or row metadata is unavailable, entries remain at normal brightness. Avoid enabling two icon plugins for the same tree.
+**Limits** · This integration depends on Paseo’s desktop/web tree markup and React row metadata, tested against 0.22.3. A Paseo update can require an adjustment. If Git or row metadata is unavailable, entries remain at normal brightness. Avoid enabling two icon plugins for the same tree.
 
 ## Development
 

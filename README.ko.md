@@ -3,6 +3,9 @@
 <p align="center">Paseo의 <strong>파일</strong>과 <strong>Git 변경사항</strong>에서 같은 아이콘으로 파일과 폴더를 찾으세요.</p>
 <p align="center"><a href="README.md">English</a> · <a href="#설치">설치</a> · <a href="#설정">설정</a> · <a href="#동작-방식">동작 방식</a></p>
 
+> [!NOTE]
+> **데스크톱과 웹에서만 사용할 수 있습니다.** Paseo iOS·Android 앱에는 아이콘 테마가 적용되지 않습니다. [모바일 지원 논의 보기](https://github.com/getpaseo/paseo/discussions/15480)
+
 ![파일 탐색기와 Git 변경사항. .gitignore는 선명하고 Git이 무시하는 node_modules와 .env는 옅게 표시됩니다.](assets/trees-ko.png)
 
 <sub>샘플 프로젝트의 트리에 플러그인을 적용한 예시입니다. 두 화면을 비교할 수 있도록 나란히 배치했습니다.</sub>
@@ -11,7 +14,7 @@ VS Code에서 늘 쓰던 [Material Icon Theme](https://github.com/material-exten
 
 ## 설치
 
-데스크톱과 웹에서 사용할 수 있습니다. 앱과 데몬 모두 **Paseo 0.22.3 이상**이 필요합니다. 워크스페이스가 있는 호스트에서 **설정 → 플러그인**을 켜세요. Paseo 플러그인은 사용자 권한으로 실행되므로 설치 전에 [클라이언트](client/)와 [Git 처리 코드](server/ignored.ts)를 확인하세요.
+앱과 데몬 모두 **Paseo 0.22.3 이상**이 필요합니다. 워크스페이스가 있는 호스트에서 **설정 → 플러그인**을 켜세요. Paseo 플러그인은 사용자 권한으로 실행되므로 설치 전에 [클라이언트](client/)와 [Git 처리 코드](server/ignored.ts)를 확인하세요.
 
 ```sh
 paseo plugin add git:isnow890/paseo-material-icons
@@ -49,7 +52,7 @@ Git 줄 수와 상태 표시 색상은 유지합니다. 한 줄로 합쳐진 폴
 
 소스 파일 내용은 전송하지 않습니다. Git은 인덱스와 설정, 무시 규칙을 읽습니다. 플러그인은 저장소 파일이나 스테이징 상태를 바꾸지 않으며 아이콘을 내려받거나 사용 기록을 수집하지 않습니다.
 
-**제약 사항** · 모바일 앱은 원래 아이콘을 유지합니다. Paseo 0.22.3의 화면 구조와 React 행 정보에 의존하므로 앱 업데이트 후 조정이 필요할 수 있습니다. Git이나 경로 정보를 확인할 수 없으면 원래 밝기를 유지합니다. 같은 트리에 아이콘 플러그인을 두 개 이상 적용하면 충돌할 수 있습니다.
+**제약 사항** · Paseo 0.22.3의 화면 구조와 React 행 정보에 의존하므로 앱 업데이트 후 조정이 필요할 수 있습니다. Git이나 경로 정보를 확인할 수 없으면 원래 밝기를 유지합니다. 같은 트리에 아이콘 플러그인을 두 개 이상 적용하면 충돌할 수 있습니다.
 
 ## 출처
 
